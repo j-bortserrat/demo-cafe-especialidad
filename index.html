@@ -333,6 +333,10 @@
   .fmark{font-family:var(--serif);font-size:1.9rem;font-weight:500;color:var(--cream)}
   .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#efe7da,#ddd0bb);color:var(--ink-soft);font-family:var(--display);font-weight:700;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;text-align:center;padding:10px}
   .ph::after{content:attr(data-label)}
+  .contact-grid{align-items:start}
+  .contact-grid .map-wrap{margin-top:0}
+  .contact-grid .map-wrap .map-embed{height:100%;min-height:360px}
+  .hours-wrap{margin-top:32px;max-width:620px}
 </style>
 </head>
 <body>
@@ -384,7 +388,7 @@
       <p>Acompañamos cada café con <em>repostería propia</em>, brunch y leches alternativas —avena, coco, almendra— para que cada visita se sienta a medida. Un rincón luminoso para empezar el día o hacer una pausa.</p>
       <p class="sign">— Aurora Specialty Coffee</p>
     </div>
-    <figure class="about-photo reveal" data-d="1"><div class="ph" data-label="Foto del local" style="aspect-ratio:4/5"></div></figure>
+    <figure class="about-photo reveal" data-d="1"><img src="img/pex-07.jpg" alt="Interior de la cafetería" loading="lazy"></figure>
   </div>
 </section>
 </section><!-- /view-inicio -->
@@ -687,12 +691,16 @@
       <button class="ctab" data-filter="brunch">Brunch y dulce</button>
     </div>
     <div class="gal">
-      <figure class="reveal" data-cat="local"><div class="ph" data-label="Local"></div></figure>
-      <figure class="reveal" data-cat="local"><div class="ph" data-label="Local"></div></figure>
-      <figure class="reveal" data-cat="local"><div class="ph" data-label="Local"></div></figure>
-      <figure class="reveal" data-cat="bebidas"><div class="ph" data-label="Café y bebidas"></div></figure>
-      <figure class="reveal" data-cat="bebidas"><div class="ph" data-label="Café y bebidas"></div></figure>
-      <figure class="reveal" data-cat="brunch"><div class="ph" data-label="Brunch y dulce"></div></figure>
+      <figure class="reveal" data-cat="local"><img src="img/pex-07.jpg" alt="Foto de el local" loading="lazy"></figure>
+      <figure class="reveal" data-cat="bebidas"><img src="img/pex-01.jpg" alt="Foto de café y bebidas" loading="lazy"></figure>
+      <figure class="reveal" data-cat="brunch"><img src="img/pex-05.jpg" alt="Foto de brunch y repostería" loading="lazy"></figure>
+      <figure class="reveal" data-cat="local"><img src="img/pex-11.jpg" alt="Foto de el local" loading="lazy"></figure>
+      <figure class="reveal" data-cat="bebidas"><img src="img/pex-02.jpg" alt="Foto de café y bebidas" loading="lazy"></figure>
+      <figure class="reveal" data-cat="bebidas"><img src="img/pex-04.jpg" alt="Foto de café y bebidas" loading="lazy"></figure>
+      <figure class="reveal" data-cat="bebidas"><img src="img/pex-08.jpg" alt="Foto de café y bebidas" loading="lazy"></figure>
+      <figure class="reveal" data-cat="bebidas"><img src="img/pex-03.jpg" alt="Foto de café y bebidas" loading="lazy"></figure>
+      <figure class="reveal" data-cat="bebidas"><img src="img/pex-06.jpg" alt="Foto de café y bebidas" loading="lazy"></figure>
+      <figure class="reveal" data-cat="bebidas"><img src="img/pex-09.jpg" alt="Foto de café y bebidas" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -740,7 +748,18 @@
         <a class="map-link" href="#" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Cómo llegar en Google Maps →</a>
       </div>
       <div class="reveal" data-d="1">
-        <ul class="hours" id="hours">
+        <div class="map-wrap reveal" id="mapWrap">
+      <iframe class="map-embed" id="mapFrame" data-src="https://www.google.com/maps?q=Espa%C3%B1a&z=5&hl=es&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de tu cafetería"></iframe>
+      <div class="map-consent" id="mapConsent">
+        <p>Para mostrar el mapa de Google necesitamos tu consentimiento de cookies de terceros.</p>
+        <button class="hero__cta" id="mapAccept" type="button">Aceptar y ver el mapa</button>
+      </div>
+    </div>
+      </div>
+    </div>
+
+    <div class="hours-wrap reveal">
+      <ul class="hours" id="hours">
           <li data-day="1"><span class="d">Lunes</span><span class="h">Cerrado</span></li>
           <li data-day="2"><span class="d">Martes</span><span class="h">09:00–14:00 · 16:00–20:00</span></li>
           <li data-day="3"><span class="d">Miércoles</span><span class="h">09:00–14:00 · 16:00–20:00</span></li>
@@ -749,15 +768,6 @@
           <li data-day="6"><span class="d">Sábado</span><span class="h">09:00–14:00 · 16:00–20:00</span></li>
           <li data-day="0"><span class="d">Domingo</span><span class="h">09:00–14:00 · 16:00–20:00</span></li>
         </ul>
-      </div>
-    </div>
-
-    <div class="map-wrap reveal" id="mapWrap">
-      <iframe class="map-embed" id="mapFrame" data-src="https://www.google.com/maps?q=Espa%C3%B1a&z=5&hl=es&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de tu cafetería"></iframe>
-      <div class="map-consent" id="mapConsent">
-        <p>Para mostrar el mapa de Google necesitamos tu consentimiento de cookies de terceros.</p>
-        <button class="hero__cta" id="mapAccept" type="button">Aceptar y ver el mapa</button>
-      </div>
     </div>
 
     <div class="getting-there reveal">
